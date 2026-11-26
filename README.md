@@ -1,6 +1,6 @@
 ---
 title: FashionLensAI
-emoji: shirt
+emoji: 👗
 colorFrom: pink
 colorTo: purple
 sdk: gradio
