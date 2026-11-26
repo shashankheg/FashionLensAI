@@ -1,0 +1,8 @@
+gradio
+pandas
+numpy
+sentence-transformers
+faiss-cpu
+torch
+transformers
+Pillow
